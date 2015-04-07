@@ -5,5 +5,6 @@ libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel 
 
 A **Copr** repository for i3-gaps _stable_ is coming - stay tuned!
 
+
 ## Ubuntu 14.04 LTS
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev

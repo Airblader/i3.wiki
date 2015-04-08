@@ -1,4 +1,4 @@
-# Compile & Install
+# Basics
 
 Please refer to the Dependencies section to see whether a package for i3-gaps is available for your distribution. If not, you can install i3-gaps as follows:
 

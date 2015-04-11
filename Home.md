@@ -1,1 +1,1 @@
-Welcome to the i3 wiki!
+Please refer to the list of pages on the side.

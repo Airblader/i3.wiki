@@ -25,8 +25,6 @@ i3-gaps is available from the AUR as [i3-gaps-git](https://aur.archlinux.org/pac
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel
 ```
 
-There is no Copr repository for i3-gaps yet, but there will be soon.
-
 ## Ubuntu (>= 14.04 LTS)
 
 ````

@@ -4,7 +4,7 @@ Please refer to the Dependencies section to see whether a package for i3-gaps is
 
 ````
 cd /path/where/you/want/the/repository
-git clone git@github.com:Airblader/i3.git i3-gaps
+git clone https://www.github.com/Airblader/i3 i3-gaps
 cd i3-gaps
 make
 sudo make install
@@ -25,7 +25,7 @@ i3-gaps is available from the AUR as [i3-gaps-git](https://aur.archlinux.org/pac
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel
 ```
 
-## Ubuntu (>= 14.04 LTS)
+## Debian / Ubuntu (>= 14.04 LTS)
 
 ````
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev libxcb-xkb-dev libxkbcommon-dev libxkbcommon-x11-dev

@@ -26,6 +26,12 @@ This is a list of packages needed to compile i3-gaps for different distributions
 ## Arch
 i3-gaps is available from the AUR as [i3-gaps-git](https://aur.archlinux.org/packages/i3-gaps-git/) and [i3-gaps-next-git](https://aur.archlinux.org/packages/i3-gaps-next-git/). Please refer to the package's dependencies if you explicitly want to know the dependencies.
 
+## Fedora 22
+````
+libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel
+
+```
+
 ## Fedora 21
 
 ````

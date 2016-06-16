@@ -32,6 +32,17 @@ i3-gaps is available from the AUR as [i3-gaps-git](https://aur.archlinux.org/pac
 
 Manjaro has a dedicated i3-gaps package provided by the Manjaro-i3 community spin. Of course you can also use the AUR packages mentioned above.
 
+## NixOS
+
+Just configure i3-gaps as window manager in your `/etc/nixos/configuration.nix`:
+```
+services.xserver.windowManager = {
+  i3-gaps.enable = true;
+  default = "i3-gaps";
+};
+```
+(Currently on [NixOS master](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/x11/window-managers/i3.nix) only)
+
 ## Fedora 22 & 23
 ````
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc

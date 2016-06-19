@@ -41,7 +41,7 @@ services.xserver.windowManager = {
   default = "i3-gaps";
 };
 ```
-(Currently on [NixOS master](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/x11/window-managers/i3.nix) only)
+(Currently on [NixOS unstable](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/x11/window-managers/i3.nix) only)
 
 ## Fedora 22 & 23
 ````

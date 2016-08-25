@@ -43,7 +43,7 @@ services.xserver.windowManager = {
 ```
 (Currently on [NixOS unstable](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/x11/window-managers/i3.nix) only)
 
-## Fedora 22 & 23
+## Fedora 22 - 24
 ````
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc
 ```

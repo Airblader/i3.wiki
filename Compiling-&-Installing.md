@@ -34,14 +34,13 @@ Manjaro has a dedicated i3-gaps package provided by the Manjaro-i3 community spi
 
 ## NixOS
 
-Just configure i3-gaps as window manager in your `/etc/nixos/configuration.nix`:
+Starting with NixOS 16.09, you can configure i3-gaps as default window manager in your `/etc/nixos/configuration.nix`:
 ```
 services.xserver.windowManager = {
   i3-gaps.enable = true;
   default = "i3-gaps";
 };
 ```
-(Currently on [NixOS unstable](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/x11/window-managers/i3.nix) only)
 
 ## Fedora 22 - 24
 ````

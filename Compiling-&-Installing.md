@@ -9,10 +9,12 @@ cd /path/where/you/want/the/repository
 git clone https://www.github.com/Airblader/i3 i3-gaps
 cd i3-gaps
 
-# do this if you want the stable branch, skip it if you want the dev branch (gaps-next)
-git checkout gaps && git pull
-
 # compile & install
+autoreconf --force --install
+rm -rf build/
+mkdir -p build && cd build/
+
+../configure --prefix=/usr --sysconfdir=/etc
 make
 sudo make install
 ```

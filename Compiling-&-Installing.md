@@ -82,7 +82,3 @@ libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-d
 ````
 libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev xcb libxcb1-dev libxcb-icccm4-dev libyajl-dev libev-dev libxcb-xkb-dev libxcb-cursor-dev libxkbcommon-dev libxcb-xinerama0-dev libxkbcommon-x11-dev libstartup-notification0-dev libxcb-randr0-dev libxcb-xrm0 libxcb-xrm-dev
 ```
-
-## Other
-
-If your distribution is not listed here, please simply try to compile i3-gaps. You will likely get errors for missing header files for which you can then figure out by which package they are provided. Alternatively, if your distribution has an i3 package, simply refer to its dependencies (or install it and then compile i3-gaps).

@@ -7,7 +7,7 @@ Questions regarding the compilation will only be answered in the following cases
 * You need to compile from source to debug an issue in the latest version.
 * You have pinged your distribution's package maintainers to provide a proper package and can link to that request.
 
-````
+```
 cd /path/where/you/want/the/repository
 
 # clone the repository
@@ -65,25 +65,25 @@ services.xserver.windowManager = {
 ```
 
 ## Fedora 22 - 24
-````
+```
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc automake
 ```
 
 ## Fedora 21
 
-````
+```
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel automake
 ```
 
 ## Ubuntu (>= 14.04 LTS, <= 16.04)
 
-````
+```
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev libxcb-xkb-dev libxkbcommon-dev libxkbcommon-x11-dev autoconf libxcb-xrm-dev
 ```
 
 You will also need libxcb-xrm-dev from a PPA
 
-````
+```
 sudo add-apt-repository ppa:aguignard/ppa
 sudo apt-get update
 sudo apt-get install libxcb-xrm-dev
@@ -91,12 +91,12 @@ sudo apt-get install libxcb-xrm-dev
 
 ## Ubuntu (>= 16.10)
 
-````
+```
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev libxcb-xkb-dev libxkbcommon-dev libxkbcommon-x11-dev autoconf libxcb-xrm0 libxcb-xrm-dev
 ```
 
 ## Debian Stretch
 
-````
+```
 libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev xcb libxcb1-dev libxcb-icccm4-dev libyajl-dev libev-dev libxcb-xkb-dev libxcb-cursor-dev libxkbcommon-dev libxcb-xinerama0-dev libxkbcommon-x11-dev libstartup-notification0-dev libxcb-randr0-dev libxcb-xrm0 libxcb-xrm-dev
 ```

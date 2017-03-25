@@ -83,7 +83,7 @@ libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-d
 
 You will also need libxcb-xrm-dev from a PPA
 
-```
+````
 sudo add-apt-repository ppa:aguignard/ppa
 sudo apt-get update
 sudo apt-get install libxcb-xrm-dev

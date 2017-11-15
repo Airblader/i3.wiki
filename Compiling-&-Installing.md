@@ -63,19 +63,19 @@ services.xserver.windowManager = {
   default = "i3";
 };
 ```
+## Fedora 
 
-## Fedora 22 - 24
+### 25 +
+i3gaps is available as community repo on [copr](copr-fe.cloud.fedoraproject.org/coprs/gregw/i3desktop/)
+
+### 22 - 24
 ```
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc automake
 ```
 
-## Fedora 21
+## Ubuntu 
 
-```
-libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel automake
-```
-
-## Ubuntu (>= 14.04 LTS, <= 16.04)
+### 14.04 - 16.04
 
 ```
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev libxcb-xkb-dev libxkbcommon-dev libxkbcommon-x11-dev autoconf libxcb-xrm-dev
@@ -89,7 +89,7 @@ sudo apt-get update
 sudo apt-get install libxcb-xrm-dev
 ```
 
-## Ubuntu (>= 16.10)
+### 16.10 +
 
 ```
 libxcb1-dev libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev libxcb-icccm4-dev libyajl-dev libstartup-notification0-dev libxcb-randr0-dev libev-dev libxcb-cursor-dev libxcb-xinerama0-dev libxcb-xkb-dev libxkbcommon-dev libxkbcommon-x11-dev autoconf libxcb-xrm0 libxcb-xrm-dev automake
@@ -110,8 +110,8 @@ libxcb-devel libxkbcommon-devel xcb-util-keysyms xcb-util-keysyms-devel xcb-util
 ## OpenSUSE 
 
 ### Leap 
-i3-gaps is available on OBS, go to https://software.opensuse.org/package/i3-gaps , select your version and click on show unstable packages
+i3-gaps is available on [OBS](https://software.opensuse.org/package/i3-gaps), select your version and click on show unstable packages
 ### Tumbleweed 
-i3-gaps is available in the main repo
+i3-gaps is available in the official repo
 
-i3-gaps will replace i3wm if already installed
+whit both source i3-gaps will replace i3 if already installed

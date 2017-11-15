@@ -106,3 +106,12 @@ libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev xcb libxcb1-dev libxcb-iccc
 ```
 libxcb-devel libxkbcommon-devel xcb-util-keysyms xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libev-devel xcb-util-cursor-devel libpcre-devel libxrandr-devel libxinerama-devel libxkbcommon-devel libstartup-notification-devel libcairo-devel pango-devel git gcc automake
 ```
+
+## OpenSUSE 
+
+### Leap 
+i3-gaps is available on OBS, go to https://software.opensuse.org/package/i3-gaps , select your version and click on show unstable packages
+### Tumbleweed 
+i3-gaps is available in the main repo
+
+i3-gaps will replace i3wm if already installed

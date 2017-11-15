@@ -68,7 +68,7 @@ services.xserver.windowManager = {
 ### 25 +
 i3gaps is available as community repo on [copr](http://copr-fe.cloud.fedoraproject.org/coprs/gregw/i3desktop/)
 
-### 22 - 24
+### 22 +
 ```
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc automake
 ```

@@ -35,7 +35,7 @@ This is a list of packages needed to compile i3-gaps for different distributions
 IMPORTANT NOTE: As of May 2016, i3 also relies on [xcb-util-xrm](https://github.com/Airblader/xcb-util-xrm) which is not yet available in all distributions. Once it is available in your distribution, please add the package name to the list(s) below. In the meantime, you might have to compile it from source.
 
 ## Arch
-i3-gaps is available from the AUR as [i3-gaps-git](https://aur.archlinux.org/packages/i3-gaps-git/) and [i3-gaps-next-git](https://aur.archlinux.org/packages/i3-gaps-next-git/). Please refer to the package's dependencies if you explicitly want to know the dependencies.
+i3-gaps is available from the AUR as [i3-gaps](https://aur.archlinux.org/packages/i3-gaps/) and [i3-gaps-next-git](https://aur.archlinux.org/packages/i3-gaps-next-git/). Please refer to the package's dependencies if you explicitly want to know the dependencies.
 
 ## Manjaro
 

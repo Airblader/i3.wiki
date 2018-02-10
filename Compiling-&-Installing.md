@@ -7,6 +7,8 @@ Questions regarding the compilation will only be answered in the following cases
 * You need to compile from source to debug an issue in the latest version.
 * You have pinged your distribution's package maintainers to provide a proper package and can link to that request.
 
+If one of these cases apply to you, please mention this in your issue. Other questions regarding how to compile (rather than a bug in the compilation) will be closed.
+
 ```
 cd /path/where/you/want/the/repository
 

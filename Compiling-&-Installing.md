@@ -123,4 +123,7 @@ i3-gaps is available on [OBS](https://software.opensuse.org/package/i3-gaps), se
 ### Tumbleweed 
 i3-gaps is available in the official repo
 
+## Gentoo
+`emerge i3-gaps`
+
 whit both source i3-gaps will replace i3 if already installed

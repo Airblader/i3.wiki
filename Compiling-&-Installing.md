@@ -74,7 +74,7 @@ services.xserver.windowManager = {
 ```
 ## Fedora 
 
-### 25 - 28
+### 28-29
 i3gaps is available as community repo on [copr](https://copr.fedorainfracloud.org/coprs/gregw/i3desktop/)
 
 ### 22 +

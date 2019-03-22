@@ -8,7 +8,7 @@ If none of the features i3-gaps ships are of interest to you, by all means pleas
 
 As a tiling window manager, i3 focuses on maximizing the use of screen estate without overlapping windows. Because of this core idea, many people feel that gaps "waste" space and are thus useless or even harmful. If you subscribe to this idea – that's fine. :-) However, please do keep in mind that i3-gaps offers a couple of features which are not related to gaps.
 
-That isn't to say that gaps do serve a purpose to many other users, though. For some this may be a purely aesthetical one, and that is also fine – everyone gets to have the kind of system they would like. Apart from this, however, there is also a functional case to be made as gaps provide visual separation which users might find helpful in distinguishing windows.
+That isn't to say that gaps don't serve a purpose to many other users, though. For some this may be a purely aesthetical one, and that is also fine – everyone gets to have the kind of system they would like. Apart from this, however, there is also a functional case to be made as gaps provide visual separation which users might find helpful in distinguishing windows.
 
 # When using gaps I get visual glitches
 

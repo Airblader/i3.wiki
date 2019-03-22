@@ -1,1 +1,0 @@
-Please refer to the list of pages on the side.

@@ -1,3 +1,5 @@
+Here is an extensive example configuration which adds binding modes to manipulate gaps at runtime.
+
 ```
 set $mode_gaps Gaps: (o)uter, (i)nner, (h)orizontal, (v)ertical, (t)op, (r)ight, (b)ottom, (l)eft
 set $mode_gaps_outer Outer Gaps: +|-|0 (local), Shift + +|-|0 (global)

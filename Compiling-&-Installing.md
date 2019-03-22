@@ -1,13 +1,17 @@
-# Basics
+# Important Note
 
-Please refer to the Dependencies section to see whether a package for i3-gaps is available for your distribution. If not, you can install i3-gaps roughly as follows. Please note that these are instructions aimed at package maintainers. We don't intend users to compile from source on their own.
+Building i3-gaps from source is an advanced topic, and as such only users with appropriate knowledge should consider doing this. It is *not* a supported way just to install i3-gaps for everyday usage. If you are a regular user wanting to install i3-gaps, please refer to the [wiki](https://github.com/Airblader/i3/wiki).
 
-Questions regarding the compilation will only be answered in the following cases:
-* You are working on providing a package for i3-gaps.
-* You need to compile from source to debug an issue in the latest version.
-* You have pinged your distribution's package maintainers to provide a proper package and can link to that request.
+Use any of these instructions at your own caution. Questions regarding the compilation will only be supported in the following cases:
 
-If one of these cases apply to you, please mention this in your issue. Other questions regarding how to compile (rather than a bug in the compilation) will be closed.
+1. You are working on providing a package for i3-gaps on some distribution.
+2. You are in need to build from source in order to debug an issue.
+3. You have asked package maintainers in your distribution to create a package for i3-gaps and can link to this request.
+4. There's an actual compilation failure caused by i3-gaps.
+
+Issues opened on this topic which do not clearly fall into one of these categories will be closed. We believe in a community, and as such we believe that each distribution's community should provide proper packages for their users.
+
+# Building
 
 ```
 cd /path/where/you/want/the/repository
@@ -33,8 +37,6 @@ If you haven't installed i3 before, you will likely get compilation errors due t
 # Dependencies
 
 This is a list of packages needed to compile i3-gaps for different distributions. If you find that anything else is needed, please edit this page accordingly. Please note that i3-gaps does not add any dependencies to i3, so the packages listed here are the same needed to install i3 itself.
-
-IMPORTANT NOTE: As of May 2016, i3 also relies on [xcb-util-xrm](https://github.com/Airblader/xcb-util-xrm) which is not yet available in all distributions. Once it is available in your distribution, please add the package name to the list(s) below. In the meantime, you might have to compile it from source.
 
 ## Arch
 

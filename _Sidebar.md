@@ -1,0 +1,5 @@
+# [1. Home](https://github.com/Airblader/i3/wiki)
+# [2. Installation](https://github.com/Airblader/i3/wiki/Installation)
+# [3. Example configuration](https://github.com/Airblader/i3/wiki/Example-Configuration)
+# [4. Frequently Asked Questions](https://github.com/Airblader/i3/wiki/Frequently-Asked-Questions)
+# [5. Building from source](https://github.com/Airblader/i3/wiki/Building-from-source)

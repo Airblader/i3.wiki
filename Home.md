@@ -2,6 +2,10 @@ Welcome to i3-gaps! This wiki contains information & help for users. If you thin
 
 ---
 
+# I want to install i3-gaps
+
+See https://github.com/Airblader/i3/wiki/Installing-i3-gaps.
+
 # I am new to i3
 
 If you are new to i3, you should read the [i3 userguide](https://i3wm.org/docs/userguide.html). It covers how i3 works and how you can use & configure it. Since i3-gaps is a fork of i3, all of this knowledge is still relevant.

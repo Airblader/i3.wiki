@@ -4,7 +4,7 @@ Welcome to i3-gaps! This wiki contains information & help for users. If you thin
 
 # I want to install i3-gaps
 
-See https://github.com/Airblader/i3/wiki/Installing-i3-gaps.
+See [Installing i3-gaps](https://github.com/Airblader/i3/wiki/Installing-i3-gaps).
 
 # I am new to i3
 

@@ -36,50 +36,10 @@ If you haven't installed i3 before, you will likely get compilation errors due t
 
 # Dependencies
 
-This is a list of packages needed to compile i3-gaps for different distributions. If you find that anything else is needed, please edit this page accordingly. Please note that i3-gaps does not add any dependencies to i3, so the packages listed here are the same needed to install i3 itself.
+This is a list of packages needed to compile i3-gaps for different distributions. Please note that i3-gaps does not add any dependencies to i3, so the packages listed here are the same needed to install i3 itself.
 
-## Arch
+## Fedora (22+)
 
-### Community
-
-i3-gaps is also available from the official Arch Community Repository as [i3-gaps](https://www.archlinux.org/packages/community/x86_64/i3-gaps/).
-
-### AUR
-
-The development version of i3-gaps is available from the AUR as [i3-gaps-next-git](https://aur.archlinux.org/packages/i3-gaps-next-git/). Please refer to the package's dependencies if you explicitly want to know the dependencies.
-
-## Manjaro
-
-Manjaro has a dedicated i3-gaps package provided by the Manjaro-i3 community spin. Of course you can also use the AUR packages mentioned above.
-
-## NixOS
-
-Starting with NixOS 16.09, you can configure i3-gaps as default window manager in your `/etc/nixos/configuration.nix`:
-
-NixOS 16.09:
-```
-services.xserver.windowManager = {
-  i3-gaps.enable = true;
-  default = "i3-gaps";
-};
-```
-
-NixOS unstable/master:
-```
-services.xserver.windowManager = {
-  i3 = {
-    enable = true;
-    package = pkgs.i3-gaps;
-  };
-  default = "i3";
-};
-```
-## Fedora 
-
-### 28-29
-i3gaps is available as community repo on [copr](https://copr.fedorainfracloud.org/coprs/gregw/i3desktop/)
-
-### 22 +
 ```
 libxcb-devel xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libXrandr-devel startup-notification-devel libev-devel xcb-util-cursor-devel libXinerama-devel libxkbcommon-devel libxkbcommon-x11-devel pcre-devel pango-devel git gcc automake
 ```
@@ -127,15 +87,3 @@ gcc make dh-autoreconf libxcb-keysyms1-dev libpango1.0-dev libxcb-util0-dev xcb 
 ```
 libxcb-devel libxkbcommon-devel xcb-util-keysyms xcb-util-keysyms-devel xcb-util-devel xcb-util-wm-devel xcb-util-xrm-devel yajl-devel libev-devel xcb-util-cursor-devel libpcre-devel libxrandr-devel libxinerama-devel libxkbcommon-devel libstartup-notification-devel libcairo-devel pango-devel git gcc automake
 ```
-
-## OpenSUSE 
-
-### Leap 
-i3-gaps is available on [OBS](https://software.opensuse.org/package/i3-gaps), select your version and click on show unstable packages
-### Tumbleweed 
-i3-gaps is available in the official repo
-
-## Gentoo
-`emerge i3-gaps`
-
-whit both source i3-gaps will replace i3 if already installed

@@ -21,6 +21,12 @@ services.xserver.windowManager = {
 };
 ```
 
+## Void
+
+```
+xbps-install -S i3-gaps
+```
+
 ## Fedora 
 
 i3-gaps is available as community repo on [copr](https://copr.fedorainfracloud.org/coprs/gregw/i3desktop/).
@@ -31,4 +37,6 @@ i3-gaps is available from the official repository starting with Tumbleweed.
 
 ## Gentoo
 
-`emerge i3-gaps`
+```
+emerge i3-gaps
+```

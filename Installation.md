@@ -10,6 +10,10 @@ The development version of i3-gaps is available from the AUR as [i3-gaps-next-gi
 
 For Manjaro there is also a dedicated i3 community spin which comes with a preconfigured system using i3-gaps.
 
+## Ubuntu
+
+There are several [PPAs](https://launchpad.net/ubuntu/+ppas?name_filter=i3-gaps) available. 
+
 ## NixOS
 
 Starting with NixOS 16.09, you can configure i3-gaps as default window manager in your `/etc/nixos/configuration.nix`:

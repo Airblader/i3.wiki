@@ -44,3 +44,9 @@ i3-gaps is available from the official repository starting with Tumbleweed.
 ```
 emerge i3-gaps
 ```
+
+## FreeBSD
+
+```
+pkg install i3-gaps
+```

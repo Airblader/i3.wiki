@@ -21,18 +21,13 @@ git clone https://www.github.com/Airblader/i3 i3-gaps
 cd i3-gaps
 
 # compile & install
-autoreconf --force --install
-rm -rf build/
-mkdir -p build && cd build/
-
-# Disabling sanitizers is important for release versions!
-# The prefix and sysconfdir are, obviously, dependent on the distribution.
-../configure --prefix=/usr --sysconfdir=/etc --disable-sanitizers
-make
-sudo make install
+mkdir -p build && cd build
+meson ..
+ninja
+meson install
 ```
 
-If you haven't installed i3 before, you will likely get compilation errors due to missing packages. To solve that, install all required dependencies as listed in the section below and rerun `make && sudo make install`.
+If you haven't installed i3 before, you will likely get compilation errors due to missing packages. To solve that, install all required dependencies as listed in the section below first.
 
 # Dependencies
 

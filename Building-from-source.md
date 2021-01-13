@@ -13,6 +13,8 @@ Issues opened on this topic which do not clearly fall into one of these categori
 
 # Building
 
+i3-gaps, like i3, uses the [meson build system](https://mesonbuild.com), and [can be built as documented there](https://mesonbuild.com/Quick-guide.html#compiling-a-meson-project). This boils down to
+
 ```
 cd /path/where/you/want/the/repository
 
@@ -24,7 +26,6 @@ cd i3-gaps
 mkdir -p build && cd build
 meson ..
 ninja
-meson install
 ```
 
 If you haven't installed i3 before, you will likely get compilation errors due to missing packages. To solve that, install all required dependencies as listed in the section below first.

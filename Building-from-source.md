@@ -22,7 +22,7 @@ cd /path/where/you/want/the/repository
 git clone https://www.github.com/Airblader/i3 i3-gaps
 cd i3-gaps
 
-# compile & install
+# compile
 mkdir -p build && cd build
 meson ..
 ninja

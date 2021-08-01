@@ -31,10 +31,12 @@ Please see [Compiling & Installing](https://github.com/Airblader/i3/wiki/Compili
 
 # Why can't you merge i3-gaps into i3?
 
-@Airblader is both the maintainer of i3-gaps and a maintainer of i3. This raises the valid question of why the two projects aren't merged. There are two main reasons for this:
+@Airblader is both the maintainer of i3-gaps and a maintainer of i3. This raises the valid question of why the two projects aren't merged. There used to be two main reasons for this:
 
-1. Gaps do not fit the philosophy of i3 laid out by its author, @stapelberg. I respect & agree with this decision and thus stand fully behind it.
+1. Gaps do not fit the philosophy of i3 laid out by its author, @stapelberg.
 2. The implementation of gaps does not live up to the code quality expectations in i3, and even conflicts with the window titlebar feature. This is mostly to keep the implementation simple in order to allow staying up to date with upstream.
+
+The first reason has since been voided, and gaps as a feature would be accepted upstream. However, due to the second point, this requires a re-implementation and significant effort, and so far this just hasn't happened.
 
 # Why doesn't i3-gaps change the name of the binaries?
 

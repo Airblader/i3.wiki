@@ -9,7 +9,7 @@ Use any of these instructions at your own caution. Questions regarding the compi
 3. You have asked package maintainers in your distribution to create a package for i3-gaps and can link to this request.
 4. There's an actual compilation failure caused by i3-gaps.
 
-Issues opened on this topic which do not clearly fall into one of these categories will be closed. We believe in a community, and as such we believe that each distribution's community should provide proper packages for their users.
+Issues opened on this topic which do not clearly fall into one of these categories will probably be closed. The Linux ecosystem is community-based, and each respective community should strive to just package i3-gaps if there is sufficient need.
 
 # Building
 

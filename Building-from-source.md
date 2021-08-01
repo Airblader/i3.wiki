@@ -13,6 +13,8 @@ Issues opened on this topic which do not clearly fall into one of these categori
 
 # Building
 
+The most important, first step is to read the section above.
+
 i3-gaps, like i3, uses the [meson build system](https://mesonbuild.com), and [can be built as documented there](https://mesonbuild.com/Quick-guide.html#compiling-a-meson-project). This boils down to
 
 ```

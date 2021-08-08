@@ -12,7 +12,12 @@ For Manjaro there is also a dedicated i3 community spin which comes with a preco
 
 ## Ubuntu
 
-There are several [PPAs](https://launchpad.net/ubuntu/+ppas?name_filter=i3-gaps) available, for example [this one](https://launchpad.net/~kgilmer/+archive/ubuntu/speed-ricer).
+There are several [PPAs](https://launchpad.net/ubuntu/+ppas?name_filter=i3-gaps) available, for example [this one](https://launchpad.net/~regolith-linux/+archive/ubuntu/release):
+
+```bash
+# add-apt-repository ppa:regolith-linux/release && apt update
+# apt install i3-gaps
+```
 
 ## NixOS
 
